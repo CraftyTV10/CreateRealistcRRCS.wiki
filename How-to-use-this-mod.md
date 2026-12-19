@@ -1,0 +1,1 @@
+Power the blocks with vanilla redstone, that is it.
